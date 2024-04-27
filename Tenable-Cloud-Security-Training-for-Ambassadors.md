@@ -52,4 +52,4 @@ Partner architects and cloud security professionals looking to learn the Tenable
         1.  Implementing JIT access control for cloud resources.
         1.  Overlaps with core modules
 
-[Lessons](/ambassador/lessons)
+[Home](Home)
