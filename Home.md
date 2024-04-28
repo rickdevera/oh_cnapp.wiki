@@ -2,4 +2,4 @@
 
 1.  [Ambassador](Tenable-Cloud-Security-Training-for-Ambassadors)
 1.  [AWSJams](Tenable-Cloud-Security-Training-for-AWSJAMs)
-1.  [Workshop](Tenable-Cloud-Security-Training-for-Workshops)
+1.  [Workshop](Tenable-Cloud-Seccurity-Training-for-Workshops)
