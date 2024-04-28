@@ -21,7 +21,7 @@ Partner architects and cloud security professionals looking to learn the Tenable
 ## Training Modules:
 ### Core training modules (Bootcamp Training)
 
-1. [Getting Started - Introduction to CNAPP](lessons/module-1-getting-started.md)
+1. [Getting Started - Introduction to CNAPP](lhttps://github.com/rickdevera/oh_cnapp/blob/main/ambassador/lessons/premodule-workbook.md)
     1.  An overview of CNAPP principles and how Tenable's solutions integrate with and enhance cloud security across AWS, Azure, and GCP.
     1.  Walkthrough 
         1.  Dashboard
