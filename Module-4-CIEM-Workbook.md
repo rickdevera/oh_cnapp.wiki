@@ -144,26 +144,24 @@ This module is a guide to demonstrate these requirements using Tenable Cloud Sec
 
     1.  Generate least-privilege recommendations for all integrated cloud environments. 
 
-    1.  `Select` the link for **All Accounts** on the top right side of the dashboard
-    1.  `Verify` that *only* the **ambassador-ro** account is slected
-    1.  `Click` on **IAM->Excessive Permissions** from the left manu.
-    1.  `Click` on the icon for **Overprivilged** user identities
-    1.  `Search` on the a users name (ie OHcnappUser001)
-    1.  `Click` on the **veritcal ellipse** on the top right of the dashboard.
-    1.  `Select` **Generate Least Priviledge policy**
-    1.  `Select` the time since created.
-    1.  View the new policy that was generated.
-
+        1.  `Verify` that *only* the **ambassador-ro** account is selected
+        1.  `Click` on **IAM->Excessive Permissions** from the left manu.
+        1.  `Click` on the icon for **Overprivilged** user identities
+        1.  `Search` on the a users name (ie OHcnappUser001)
+        1.  `Click` on the **veritcal ellipse** on the top right of the dashboard.
+        1.  `Select` **Generate Least Priviledge policy**
+        1.  `Select` the time since created.
+        1.  `View` the new policy that was generated.
+      
     1.  Validation question
-        1.  Provide reasons where you would want to exclude IAM resources from Findings.
+        - Provide reasons where you would want to exclude IAM resources from the Findings results.
 
 
     1.  Utilize Tenable Cloud Security’s IaC templates for quick remediation and implement automatic remediation for identities with excessive access.
-
-    1.  `Click` on **IAC** from the left menu
-    1.  `Click` on the *failed** scan
-    1.  `Click` on in the row were IaC misconfiguratoins were found.
-    1.  `Review` the policy that was created.
+        1.  `Click` on **IAC** from the left menu
+        1.  `Click` on the *failed** scan
+        1.  `Click` on in the row were IaC misconfiguratoins were found.
+        1.  `Review` the policy that was created.
 
 
 
