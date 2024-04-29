@@ -44,6 +44,7 @@ A multinational corporation operates a complex cloud infrastructure across multi
     1.   Implement risk-based identity governance to highlight critical security issues and automate least-privilege remediation.
 
 ### Requirements and CIEM Features
+
 1. **Effective Permissions**
    - **Visibility into Effective Permissions in AWS:** The CIEM solution must provide insights into permissions granted by IAM policies, conditions, resource policies, permission boundaries (PB), and service control policies (SCPs).
    - **Visualization and Analysis:** The solution should enable visualizing effective permissions from identity and resource perspectives, with querying capabilities for deeper analysis.
@@ -64,11 +65,14 @@ ____
 
 This module is a guide to demonstrate these requirements using Tenable Cloud Security:
 
+#### Demo Effective Permissions
+
 1. **Visibility into Effective Permissions:**
     - Use Tenable Cloud Security to view effective permissions for federated identities and other AWS accounts. Examine IAM policies, SCPs, and resource policies.
     - Visualize effective permissions from identity and resource perspectives to understand the overall permission structure.
 
-    1.  An extensive reference can be found *[here](https://docs.ermetic.com/docs/identity-intelligence#identity-column-data)*, but we will go through a few of the steps to demo.
+    1.  An extensive reference for visibility into permissions can be found *[here](https://docs.ermetic.com/docs/identity-intelligence#identity-column-data)*, the following steps provide some insight over how to demo effective permissions.  
+
         1.  `Click` on the **IAM** menu item from the left-menu
         1.  `Select` **Identity Intellligence**
         1.  `Mouse-over` each of the icons under the **Permission Category Column** <sup>[Reference](https://docs.ermetic.com/docs/permission-analysis-and-risk-levels)</sup>
@@ -83,8 +87,8 @@ This module is a guide to demonstrate these requirements using Tenable Cloud Sec
 
 
 1. **Identity Governance and Risk Analysis:**
-   - Analyze identity configurations to identify misconfigurations (e.g., inactive accounts, static keys, lack of MFA).
-   - Use Tenable Cloud Security's risk-based visibility to prioritize identities that require immediate attention.
+   - Analyze identity configurations to identify misconfigurations (e.g. inactive accounts, static keys, lack of MFA).
+   - Tenable Cloud security provides many ways to display risk-based visibility to prioritize identities that require immediate attention.
 
     1.  Finding lack of MFA use
         1.  `Click` on **Inventory**, from the left menu
@@ -99,106 +103,11 @@ This module is a guide to demonstrate these requirements using Tenable Cloud Sec
         1.  `Click` on **Findings** from the left menu
         1.  `Filter` on the **IAM** Category and **Critical** and **High** Severity level
 
+
     1.  Validation Question
         1.  Find the name(s) of the **Critical** severity resource with the **Resource Owner** of ohhcnapp@gmail.com
 
 
-1. **Least Privilege Analysis and Recommendations:**
-   - Generate least-privilege recommendations for AWS based on excessive permissions identified by Tenable Cloud Security.
-   - Analyze cloud activity logs to determine if any identities are granted more permissions than necessary.
-
-   1.  `Click` on 
-
-1. **Remediation:**
-   - Create IaC templates (Terraform or CloudFormation) to automatically remediate excessive permissions in AWS.
-   - Enable automatic remediation for identities with excessive access, allowing Tenable Cloud Security to enforce least-privilege configurations. 
-
-
-
-
-
-With these steps, you can demonstrate how Tenable Cloud Security can meet the requirements for effective permissions, identity governance, least privilege, and remediation in a complex AWS environment.
----
-
-
-### Use Case Scenario: RCD Systems' CIEM Solution with Tenable Cloud Security
-
-#### Background
-RCD Systems is expanding rapidly, integrating more services and applications into its cloud infrastructure. With this expansion, managing and securing cloud identities and their permissions has become increasingly complex. The company needs a CIEM solution that provides comprehensive visibility and control over cloud identities and their entitlements across AWS, Azure, and GCP platforms to maintain a robust security posture. <sup>AI generated</sup>
-
-#### Customer Requirements 
-
-##### Effective Permissions
-
-1. **Visibility into Effective Permissions**:  The CIEM solution must offer detailed insights into IAM Policies, Conditions, Resource Policies, Permission Boundaries (PB), and Service Control Policies (SCPs) within AWS to understand the effective permissions of identities.
-
-
-##### Identity Governance
-
-1. **Contextual Risk Prioritization for Identities**: The CIEM solution should evaluate and prioritize identity risks based on their access rights and activities.
-
-1. **Visibility into 3rd Party Access**: Monitoring and managing third-party access to RCD Systems’s cloud environments is crucial for preventing unauthorized access.
-
-1. **Visibility into Misconfigured Identities**: Identifying identities with potential risks, such as inactivity, use of static keys, or lack of MFA, is vital for maintaining security hygiene.
-
-##### Least-Privilege Access
-
-1. **Analyze Excessive Permissions**: The solution should analyze permissions based on cloud provider APIs and activity logs to identify and highlight excessive permissions.
-
-1. **Visualize and Remediate Excessive Permissions**: It should offer visualization tools for excessive permissions and generate recommendations for achieving least-privilege access.
-
-##### Remediation
-
-1. **Least-Privilege Recommendations and IaC Templates**: Generate actionable recommendations for quick remediation.
-
-1. **Automatic Remediation**: For identities identified with excessive access, the solution should offer capabilities for automatic remediation.
-
-##### Alerting and Continous Monitoring
-
-1.  System must provide monitoring and alerts of updates and changes to identity permissions.
-
-______
-
-#### Demo Steps
-
-1. **Setup and Configuration**: Begin by setting up Tenable Cloud Security in RCD Systems’s cloud environment. Integrate with AWS, Azure, and GCP to ensure comprehensive coverage.
-
-##### Meeting requirements for Effective Permissions
-
-1. **Demonstrate Effective Permissions**: Utilize Tenable Cloud Security to scan and visualize effective permissions across cloud identities, assessing federated, AWS, Azure, and GCP identities for compliance with the principle of least privilege.
-
-    1.  From the left-menu on the Tenable Cloud Security Dashboard
-        1.  `Click` on **IAM->Identity Intelligence**
-        1.  `Click` on **Permission Severity** and filter on **Critical and High**  
-            - Note under the **Services** and **Resources** this will show the number of services and resources that identity has access to.  
-        `Click` [Identity Column Table](https://docs.ermetic.com/docs/identity-intelligence#identity-column-data) for additional information.
-        1.  `Click` on **IAM->Permission Query**
-
-            - This will perform flexible and granular queries across all cloud identities to quickly surface problems of interest related to granted permissions. 
-            - Use case examples:
-                - Identities in a non-production account that have permissions in a production account, with an unrestricted resource scope.
-                - Storage buckets that a specific identity has permissions to delete objects on.
-                - Identity users that have Data Access permissions to a specific resource ID
-
-
-##### Identity Governance
-
-1. **Risk Assessment and Prioritization**: 
-    - Conduct a risk assessment of cloud identities, prioritizing remediation efforts based on the contextual risk associated with each identity.
-    - Contextual Risk Prioritization for Identities: The CIEM solution should evaluate and prioritize identity risks based on their access rights and activities.  
-
-    1.  To conduct a risk assessment
-        1.  Discovery and Identify Cloud resources and entitlements
-        1.  Assess/Analyze permissions, identify misconfigurations
-        1.  Prioritize the risk
-        1.  Remediate
-
-    1.  Discovery
-        1.  From the left-menu, `Select` **IAM->Dashboard**
-        1.  View the different trends, graphs, charts, and `Click` on the items to drill-down
-
-    1.  Assess/analyze permissions
-        `Click` on **IAM->Permissions Query**
 
 
 1. **Visibility into 3rd Party Access**: Monitoring and managing third-party access to CloudTech’s cloud environments is crucial for preventing unauthorized access.
@@ -225,6 +134,9 @@ ______
     1.  `Click` on the icon for **Overprivilged** service identities.
     1.  `Click` on the resources to drill down to the details.
 
+    1.  Validation question
+        1.  What is the name of the service role that has a Jira Ticket issued?
+
       
 ##### Remediation
 
@@ -242,6 +154,8 @@ ______
     1.  `Select` the time since created.
     1.  View the new policy that was generated.
 
+    1.  Validation question
+        1.  Provide reasons where you would want to exclude IAM resources from Findings.
 
 
     1.  Utilize Tenable Cloud Security’s IaC templates for quick remediation and implement automatic remediation for identities with excessive access.
