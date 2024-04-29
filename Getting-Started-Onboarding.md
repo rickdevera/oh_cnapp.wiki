@@ -25,6 +25,9 @@ This document outlines test scripts designed as a startup guide:
 - Unique login to Tenable Cloud Security platform with [view, collaborator, administrator] log in permissions.
 - AWS account.
 - Pre-defined compliance standards and policies.
+- *Review the RFP questionaire*.  The features mostly map to the RFP boiler plate.
+- PingIdentity to use for SSO
+- Jira to demonstrate help desk
 
 ## Test Steps
 
