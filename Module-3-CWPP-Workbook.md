@@ -1,7 +1,6 @@
 
-[IMAGEDIR]: "images/LeftHandMenu.png"
 
-# Tenable Cloud Security Lab Workbook - Module 2
+# Tenable Cloud Security Lab Workbook
 
 ## Introduction
 
