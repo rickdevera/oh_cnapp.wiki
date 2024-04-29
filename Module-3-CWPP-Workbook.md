@@ -326,7 +326,7 @@ Customer has recently expanded its cloud infrastructure to utilize services from
             1.  Using the **Tenable Best Practices** *compliance reports*, how many resources violate the policies for **Traffic Encryption**?
                 
             
-
+[Home](Home)
 
 
 
