@@ -27,14 +27,14 @@ Partner architects and cloud security professionals looking to learn the Tenable
         1.  Dashboard
         1.  Onboarding cloud platforms.
         1.  Settings
-1.  [Cloud Security Posture Management (CSPM)](lessons/module-3-cspm-workbook.md)
+1.  [Cloud Security Posture Management (CSPM)](Module-2-CSPM-Workbook)
     1.  Discover and identify CSPM  use-case scenarios and apply  continuous monitoring and compliance.
     1.  Security and compliance best practices in a multi-cloud environment.
-1.  [Cloud Workload Protection (CWPP)](lessons/module-2-cwpp-workbook.mdmodule-2)
+1.  [Cloud Workload Protection (CWPP)](Module-3-CWPP-Workbook)
     1.  Use-case scenario
     1.  Deep dives into identifying and securing cloud workloads (serverless, virtual machines, containers) against vulnerabilities and threats for CWPP
     1.  Apply Best practices for securing workloads across multiple cloud platforms.
-1.  [Cloud Infrastructure Entitlement Management (CIEM)](lessons/module-4-ciem-workbook.md)
+1.  [Cloud Infrastructure Entitlement Management (CIEM)](Module-4-CIEM-Workbook)
     1.  Understanding CIEM and its use-cases for security.
     1.  Managing and securing cloud identities and entitlements on AWS, Azure, and GCP.
 
