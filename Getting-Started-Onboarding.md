@@ -58,12 +58,11 @@ Instructor will walk you through the steps for adding an account to AWS.
         1.  ECR Scanning
     1.  `Click` on **Next**
     1.  While the **Cloud Formation (AWS Console)** is selected
-        1.  `Click` on **click here**
-    This will generate the Cloud Formation Template with the proper IAM roles and permissions to connect with Tenable Cloud Security and guide you to **Create** a Cloud Formation stack.
-    (ie.  **CloudFormation->Stacks->Create Stack**)
+        1.  `Click` on **click here**  
+        - This will generate the Cloud Formation Template with the proper IAM roles and permissions to connect with Tenable Cloud Security and guide you to **Create** a Cloud Formation stack.(ie.  **CloudFormation->Stacks->Create Stack**)
 ____
 ##### On AWS Console
-    1.  If you haven't done so already, `Login` to the AWS Console.
+1.  If you haven't done so already, `Login` to the AWS Console.
     1.  In the <u>AWS Console</u>  
         1.  `Verify` the parameters
         1.  `Scroll` down to the bottom of the page
@@ -74,12 +73,12 @@ ____
 _____
 ##### On Tenable Cloud Security Console
 
-    1.  On the <u>Tenable Cloud Security</u> dashboard
-        1.   `Paste` the **Role ARN** from the step above.
-        1.  `Click` on **Next** to complete
+1.  On the <u>Tenable Cloud Security</u> dashboard
+    1.   `Paste` the **Role ARN** from the step above.
+    1.  `Click` on **Next** to complete
         **Note:  Cloud Trail configuration will not be completed in this module, however you can follow the directions in teh documenation if you want to continue adding Cloud Trail
-        1.  `Click` on **Finish**
-        1.  `Click` on **Done**
+    1.  `Click` on **Finish**
+    1.  `Click` on **Done**
 
 ![Example of Completed Account](images/cloud_account-module-1.png)
 
