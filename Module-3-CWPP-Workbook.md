@@ -22,9 +22,9 @@
 
 - Customer has recently expanded its cloud infrastructure to utilize services from AWS, Azure, and GCP to enhance scalability and redundancy. However, this multi-cloud strategy has led to complexity in managing security postures and ensuring compliance with various standards. They need a CSPM solution that provides comprehensive visibility and control over their cloud environment.  Below are the customer requirements. <sup>(AI Generated)</sup>
 
-#### Customer Requirements:
+### Customer Requirements
 
-##### Discovery
+#### Discovery
 
 1. A complete inventory of their cloud assets across AWS, Azure, and GCP.
 1. Detailed visibility into the metadata and relationships of those resources. 
@@ -34,7 +34,7 @@
 1. Visualization of network exposure to assess external access risks.
 1. Insights into federated identity providers like PingIdentity, Azure AD, Okta for identity and access management.
 
-##### Misconfigurations
+#### Misconfigurations
 
 1. A robust mechanism to detect and alert on misconfigurations across various cloud resources.
 1. Step-by-step guidance to remediate identified misconfigurations.
@@ -46,13 +46,13 @@
 1. Custom policy creation to enforce specific security postures.
 1. Automatic categorization of findings to streamline remediation processes.
 
-##### Compliance
+#### Compliance
 
 1. Compliance checks against industry standards and best practices, including CIS Benchmarks.
 1. Creation and filtering of findings by custom compliance standards set by the customer
 1. Availability of built-in reports in formats like CSV and PDF, as well as custom and scheduled reporting capabilities.
 
-#### Steps to demo the requirements
+#### Steps to meet Discovery requirements
 
 1.  A complete inventory of their cloud assets across AWS, Azure, and GCP.
     - The Dashboard can be used to:
@@ -123,6 +123,8 @@
     1.  In this environment federated access is going through <u>Tenable One</u>.  For this demo lab, console access to Tenable Cloud Security is setup through <u>TenableOne</u>.  with SSO access to Cloud Security using TenableOne.
     1.  Setting up Federated IDP is covered in the Advanced (Elective) Training Module
     1.  To demo this setup an IDP with AWS Identity Access Center
+
+#### Steps to meet Misconfiguration requirements
 
 1.  A robust mechanism to detect and alert on misconfigurations across various cloud resources.
     1.  These steps will be instructor lead as settings are not available through users with Collaborator access.  The lab is configured to send alerts by setting up an Automation rule and can also be sent other integration methods such as a SEIM or Webhooks.
@@ -283,6 +285,7 @@
         1.  `Expand` each category to drills down into each subcategory.  
         
         [Reference:  Asset Inventory (online docs)](https://docs.ermetic.com/docs/view-your-asset-inventory)
+#### Steps to Meet Compliance Requirements
 
     1.  Compliance and Reporting Requirements
         1.  Compliance checks against industry standards and best practices (ie AWS Well Architected, NIST 800-171, etc).
@@ -292,6 +295,10 @@
                 1.  `Select` **Compliance** from the left-menu.
                 1.  `Expand` **Tenable Best Practices**.
                 1.  `Expand` to drill down and uncover passed/failed policies.  
+            1.   Repeat the same steps above for AWS Well-Architected report
+                1.  `Search` for **AWS Well Architected** compliance report.
+                1.  `Click` on the **download** icon on the far right of the row 
+                1.  `Export` the report to a PDF. 
 
         1. Creation and filtering of findings by custom compliance standards set by the company.      
         - These steps will create custom compliane reports.  Be sure the names are unique.
@@ -324,6 +331,8 @@
 
         1.   Validation Question
             1.  Using the **Tenable Best Practices** *compliance reports*, how many resources violate the policies for **Traffic Encryption**?
+            1.  Architect is working on their AWS Well Architected Review, which compliance report can they use to assist them in uncovering areas of risk?
+            1.  Customer is working on the AWS Foundational Technical Review (FTR), which compliance report for their submission to FTR certification?
                 
             
 [Home](Home)
