@@ -80,7 +80,6 @@ _____
     1.  `Click` on **Finish**
     1.  `Click` on **Done**
 
-![Example of Completed Account](images/cloud_account-module-1.png)
 
 **Note:** Depending on the size of the account (assests/services) the system can take several minutes to process the data in the account.
 
@@ -94,9 +93,7 @@ Navigate to different areas of the dashboard for familiarization, learn to filte
 
 #### Steps
 
-1.  `Move` mouse pointer to far-left menu with icons.  Notice the pullout menu item  
-
-<img src="images/LeftHandMenu.png" width="175">
+1.  `Move` mouse pointer to far-left menu with icons. 
 
 
 1.  For an explation of the each menu item, `click` the 
