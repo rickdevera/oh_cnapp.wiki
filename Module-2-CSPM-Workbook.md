@@ -118,9 +118,9 @@ This section will provide you demo steps to identify workloads and containers th
 1.  Another search method
     Another way to quickly find assets that are misconfigured is to search by the **Policy**
     1.  `Click` on **Policy** on the left menu
-    1.  `Click` the **Filter** button and `Enter` **unpatched** 
+    1.  `Click` the **Name** button and `Enter` **unpatched** 
     1.  From the list `Select`  **Container image has an unpatched operating system**
-    1.  `Click` on the one of the links under the **Risk** (ie <b><u>2 out of 5 resources failed...)</u></b>
+    1.  `Click` on the one of the links under the **Failed Resources**.
 
 
 ###### CI/CD pipeline and integration
