@@ -81,8 +81,7 @@ This module is a guide to demonstrate these requirements using Tenable Cloud Sec
         1.  On the far right of each row, `Click` on the **veritical ellipse** to view more information about the identity (ie.  Generate least privileged policies)
 
     1.  Validation Question:
-        1.  What is the resource name that includes permission category of **Data** and user **AWS Lambda** services?
-        1.  What was the name of the matched(violated) policy?
+
 
 
 
