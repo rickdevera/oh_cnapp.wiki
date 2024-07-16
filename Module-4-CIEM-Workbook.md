@@ -74,16 +74,14 @@ This module is a guide to demonstrate these requirements using Tenable Cloud Sec
     1.  An extensive reference for visibility into permissions can be found *[here](https://docs.ermetic.com/docs/identity-intelligence#identity-column-data)*, the following steps provide some insight over how to demo effective permissions.  
 
         1.  `Click` on the **IAM** menu item from the left-menu
-        1.  `Select` **Identity Intellligence**
+        1.  `Select` **Identity Intelligence**
         1.  `Mouse-over` each of the icons under the **Permission Category Column** <sup>[Reference](https://docs.ermetic.com/docs/permission-analysis-and-risk-levels)</sup>
             - this will provide with a mapping of identity activity categories, and a color-coded risk severity level.
         1.  `Click` on the number under **Findings**, this will provide the number of findings associated with the identity. Click on the number to view a searchable list of the findings.
-        1.  On the far right of each row, `Click` on the **veritical ellipse** to view more information about the identity (ie.  Generate least privileged policies)
+        1.  On the far right of each row, `Click` on the **vertical ellipse** to view more information about the identity (ie.  Generate least privileged policies)
 
     1.  Validation Question:
-
-
-
+        1.  What Activity Categories are mapped to the role named **ohcnapp-base-stack-OHcnappEC2PrivilegedEscalation**?
 
 1. **Identity Governance and Risk Analysis:**
    - Analyze identity configurations to identify misconfigurations (e.g. inactive accounts, static keys, lack of MFA).
@@ -97,15 +95,14 @@ This module is a guide to demonstrate these requirements using Tenable Cloud Sec
     1.  Find inactive accounts
         1.  `Click` on **IAM->Dashboard** from the left menu
         1.  Note the graph for inactive accounts for both user accounts  and service accounts.
+        1.  Validation Question
+            1.  How many inactive user accounts were found?
 
     1.  Immediate action based on severity level.
         1.  `Click` on **Findings** from the left menu
         1.  `Filter` on the **IAM** Category and **Critical** and **High** Severity level
-
-
-    1.  Validation Question
-        1.  Find the name(s) of the **Critical** severity resource with the **Resource Owner** of ohhcnapp@gmail.com
-
+        1.  Validation Question
+            1.  How many critical severity policy violations were found?  How many high severity policy violation were found?
 
 
 
@@ -130,11 +127,11 @@ This module is a guide to demonstrate these requirements using Tenable Cloud Sec
 1. Analyze permissions to identify excessive access rights. 
 
     1.  From the left menu, `Select`  **IAM->Excessive* Permissions**
-    1.  `Click` on the icon for **Overprivilged** service identities.
+    1.  `Click` on the icon for **Overprivileged** service identities.
     1.  `Click` on the resources to drill down to the details.
 
     1.  Validation question
-        1.  What is the name of the service role that has a Jira Ticket issued?
+        1.  What is the names of the Overprivileged Users? 
 
       
 ##### Remediation
@@ -145,10 +142,10 @@ This module is a guide to demonstrate these requirements using Tenable Cloud Sec
 
         1.  `Verify` that *only* the **ambassador-ro** account is selected
         1.  `Click` on **IAM->Excessive Permissions** from the left manu.
-        1.  `Click` on the icon for **Overprivilged** user identities
+        1.  `Click` on the icon for **Overprivileged** user identities
         1.  `Search` on the a users name (ie OHcnappUser001)
-        1.  `Click` on the **veritcal ellipse** on the top right of the dashboard.
-        1.  `Select` **Generate Least Priviledge policy**
+        1.  `Click` on the **vertical ellipse** on the top right of the dashboard.
+        1.  `Select` **Generate Least Privilege policy**
         1.  `Select` the time since created.
         1.  `View` the new policy that was generated.
       
@@ -159,7 +156,7 @@ This module is a guide to demonstrate these requirements using Tenable Cloud Sec
     1.  Utilize Tenable Cloud Security’s IaC templates for quick remediation and implement automatic remediation for identities with excessive access.
         1.  `Click` on **IAC** from the left menu
         1.  `Click` on the *failed** scan
-        1.  `Click` on in the row were IaC misconfiguratoins were found.
+        1.  `Click` on in the row were IaC misconfigurations were found.
         1.  `Review` the policy that was created.
 
 
@@ -172,6 +169,6 @@ This module is a guide to demonstrate these requirements using Tenable Cloud Sec
     1.  `Review` and `Interpret` the *ratings* for each compliance reports found.
 
     1.  Validation question
-        1.  Which compliances give a score 70% and above.
+        1.  Which compliance reports give a score 70% and above.
 
 [Home](Home)
