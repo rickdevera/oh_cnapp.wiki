@@ -79,9 +79,10 @@
         1.  `Click` on the **name* of the EC2 Instance.
         1.  Under the **Overview** tab, the relationships and metadata will be displayed under the **General** heading.
         1.  `Scroll` down and review **Created by**, **Availability Zone**, and **Role** 
+
     1.  **Validation Question**
         1.  Which IAM role is assigned to the EC2 instance?
-        1.  How was this resource created?
+        1.  What managed policy is assigned to the IAM role for OHcnappEC2Workload01?
 
 1.  The ability to search and filter across clouds for quick access to specific data points.
     1.  From the Dashboard, 'Click' on the **Search Bar** on the top of the dashboard
